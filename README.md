@@ -45,6 +45,11 @@ class Avci:
 | [**Chameleon**](https://github.com/Avci65/Chameleon) | The Chameleon — Telegram oyun botu 🦎 |
 | [**AvciRolBot**](https://github.com/Avci65/AvciRolBot) | Telegram rol yönetim botu 🤖 |
 | [**101okey**](https://github.com/Avci65/101okey) | 101 Okey oyunu 🎲 |
+| **market-intelligence-platform** 🔒 | BIST ve ABD hisseleri için çok ajanlı piyasa araştırma ve kantitatif analiz platformu · backtest, indikatörler · Python 📈 |
+| **Muzik-reccomender** 🔒 | Zevke duyarlı hibrit müzik öneri sistemi araştırması · ALS, içerik tabanlı modeller, çoklu veri seti · IEEE rapor 🎧 |
+| **THERMO-X** 🔒 | PIC16F877A tabanlı mikrobilgisayar projesi · Assembly firmware + UART üzerinden Python arayüzü 🌡️ |
+
+<sub>🔒 = private repo (kod gizli)</sub>
 
 ### 📊 Av İstatistikleri
 
